@@ -732,7 +732,7 @@ $j(document).ready(function() {
         
         // 202609
         const form = document.getElementById('postform');
-        if (form && !form.elements['msgto']) {
+        if (form && form.elements['attach[]']) {
         		// loading layer
         		$j('<style>')
 					.prop('type', 'text/css')
